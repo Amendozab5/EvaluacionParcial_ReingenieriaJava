@@ -1,0 +1,15 @@
+# Salida intermedia de compilación (el JAR final de dist/ sí se conserva)
+SistemaGestionContable/build/
+
+# Metadatos locales que Apache NetBeans genera al abrir el proyecto
+SistemaGestionContable/nbproject/private/
+SistemaGestionContable/dist/README.TXT
+
+# Archivos de ejecución y diagnóstico
+*.class
+hs_err_pid*.log
+replay_pid*.log
+
+# Material de trabajo local
+_trabajo/
+capturas/_preview/
